@@ -8,8 +8,7 @@ return [
     |--------------------------------------------------------------------------
     | Use ZipRepository to avoid Git commands.
     */
-    'repository_source' => \Salahhusa9\Updater\RepositorySource\ZipRepository::class,
-
+'repository_source' => \Salahhusa9\Updater\RepositorySource\GithubRepository::class,
     /*
     |--------------------------------------------------------------------------
     | GitHub Authentication (Optional)

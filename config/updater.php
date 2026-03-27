@@ -4,19 +4,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Git Path
-    |--------------------------------------------------------------------------
-    | Optional. Path to git binary, leave null to auto-detect.
-    */
-    'git_path' => null,
-
-    /*
-    |--------------------------------------------------------------------------
     | Repository Source
     |--------------------------------------------------------------------------
-    | We are using GithubRepository class to fetch releases from GitHub.
+    | Use ZipRepository to avoid Git commands.
     */
-    'repository_source' => \Salahhusa9\Updater\RepositorySource\GithubRepository::class,
+    'repository_source' => \Salahhusa9\Updater\RepositorySource\ZipRepository::class,
 
     /*
     |--------------------------------------------------------------------------
@@ -32,7 +24,6 @@ return [
     |--------------------------------------------------------------------------
     | Update Options
     |--------------------------------------------------------------------------
-    | Post-update tasks, maintenance mode, cache clearing, migrations etc.
     */
     'allow_major' => true,
     'allow_minor' => true,

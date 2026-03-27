@@ -15,9 +15,9 @@ return [
     |--------------------------------------------------------------------------
     | Leave token null for public repositories.
     */
-    'github_token' => null,
-    'github_username' => 'PatelManasi',           // your GitHub username
-    'github_repository' => 'PHP_Laravel12_Update',// public repo name
+'github_token' => env('GITHUB_TOKEN'),
+'github_username' => env('GITHUB_USERNAME'),
+'github_repository' => env('GITHUB_REPOSITORY'),
 
     /*
     |--------------------------------------------------------------------------

@@ -6,26 +6,28 @@ return [
     |--------------------------------------------------------------------------
     | Repository Source
     |--------------------------------------------------------------------------
-    | Use ZipRepository to avoid Git commands.
+    | Use GithubRepository for GitHub-based updates
     */
-    // 'repository_source' => \Salahhusa9\Updater\RepositorySource\ZipRepository::class,
+
     'repository_source' => \Salahhusa9\Updater\RepositorySource\GithubRepository::class,
 
     /*
     |--------------------------------------------------------------------------
     | GitHub Authentication (Optional)
     |--------------------------------------------------------------------------
-    | Leave token null for public repositories.
+    | Leave token null for public repositories or use env values for safety
     */
+
     'github_token' => env('GITHUB_TOKEN'),
-    'github_username' => 'PatelManasi',
-    'github_repository' => 'PHP_Laravel12_Update',
+    'github_username' => env('GITHUB_USERNAME', 'PatelManasi'),
+    'github_repository' => env('GITHUB_REPOSITORY', 'PHP_Laravel12_Update'),
 
     /*
     |--------------------------------------------------------------------------
     | Update Options
     |--------------------------------------------------------------------------
     */
+
     'allow_major' => true,
     'allow_minor' => true,
     'allow_patch' => true,

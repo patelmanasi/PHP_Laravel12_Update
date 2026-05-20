@@ -8,8 +8,8 @@ return [
     |--------------------------------------------------------------------------
     | Use ZipRepository to avoid Git commands.
     */
-    'repository_source' => \Salahhusa9\Updater\RepositorySource\ZipRepository::class,
-//  'repository_source' => \Salahhusa9\Updater\RepositorySource\GithubRepository::class,
+    // 'repository_source' => \Salahhusa9\Updater\RepositorySource\ZipRepository::class,
+    'repository_source' => \Salahhusa9\Updater\RepositorySource\GithubRepository::class,
 
     /*
     |--------------------------------------------------------------------------
@@ -17,9 +17,9 @@ return [
     |--------------------------------------------------------------------------
     | Leave token null for public repositories.
     */
-    'github_token' => null,
-    'github_username' => 'PatelManasi',           // your GitHub username
-    'github_repository' => 'PHP_Laravel12_Update',// public repo name
+    'github_token' => env('GITHUB_TOKEN'),
+    'github_username' => 'PatelManasi',
+    'github_repository' => 'PHP_Laravel12_Update',
 
     /*
     |--------------------------------------------------------------------------
